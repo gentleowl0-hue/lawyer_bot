@@ -1,0 +1,112 @@
+[
+  {
+    "id": "contract_service_b2b",
+    "category": "Договоры",
+    "subcategory": "Договоры между юрлицами",
+    "title": "Договор оказания услуг (B2B)",
+    "description": "Подходит для оформления услуг между двумя юридическими лицами.",
+    "tags": ["договор", "услуги", "юрлицо", "b2b"],
+    "file_url": "https://example.com/docs/contract_service_b2b.docx",
+    "user_types": ["business"],
+    "cases": ["services", "general"]
+  },
+  {
+    "id": "rent_flat_personal",
+    "category": "Договоры",
+    "subcategory": "Аренда",
+    "title": "Договор аренды квартиры",
+    "description": "Используется при сдаче квартиры в аренду между физлицами.",
+    "tags": ["аренда", "квартира", "жилье", "договор"],
+    "file_url": "https://example.com/docs/rent_flat_personal.docx",
+    "user_types": ["personal"],
+    "cases": ["real_estate"]
+  },
+  {
+    "id": "contract_rent_commercial",
+    "category": "Договоры",
+    "subcategory": "Аренда",
+    "title": "Договор аренды коммерческого помещения",
+    "description": "Для аренды офисов, магазинов и других коммерческих помещений.",
+    "tags": ["аренда", "коммерция", "офис", "помещение"],
+    "file_url": "https://example.com/docs/contract_rent_commercial.docx",
+    "user_types": ["business"],
+    "cases": ["real_estate"]
+  },
+  {
+    "id": "claim_debt",
+    "category": "Претензии и жалобы",
+    "subcategory": "Взыскание долга",
+    "title": "Претензия о взыскании долга",
+    "description": "Для досудебного урегулирования задолженности.",
+    "tags": ["претензия", "долг", "взыскание", "деньги"],
+    "file_url": "https://example.com/docs/claim_debt.docx",
+    "user_types": ["personal", "business"],
+    "cases": ["debt"]
+  },
+  {
+    "id": "complaint_consumer",
+    "category": "Претензии и жалобы",
+    "subcategory": "Защита прав потребителей",
+    "title": "Жалоба на нарушение прав потребителя",
+    "description": "Подается в контролирующие органы при нарушении прав потребителя.",
+    "tags": ["жалоба", "потребитель", "права", "роспотребнадзор"],
+    "file_url": "https://example.com/docs/complaint_consumer.docx",
+    "user_types": ["personal"],
+    "cases": ["complaint"]
+  },
+  {
+    "id": "contract_work_b2c",
+    "category": "Договоры",
+    "subcategory": "Договоры с физлицами",
+    "title": "Договор возмездного оказания услуг (B2C)",
+    "description": "Для оформления услуг между юрлицом и физлицом.",
+    "tags": ["договор", "услуги", "физлицо", "b2c"],
+    "file_url": "https://example.com/docs/contract_work_b2c.docx",
+    "user_types": ["business", "personal"],
+    "cases": ["services", "general"]
+  },
+  {
+    "id": "power_of_attorney",
+    "category": "Доверенности",
+    "subcategory": "Общие",
+    "title": "Доверенность на представление интересов",
+    "description": "Универсальная доверенность для представления интересов в различных организациях.",
+    "tags": ["доверенность", "представительство", "полномочия"],
+    "file_url": "https://example.com/docs/power_of_attorney.docx",
+    "user_types": ["personal", "business"],
+    "cases": ["general"]
+  },
+  {
+    "id": "statement_court",
+    "category": "Судебные документы",
+    "subcategory": "Исковые заявления",
+    "title": "Исковое заявление о взыскании задолженности",
+    "description": "Для подачи иска в суд о взыскании долга.",
+    "tags": ["иск", "суд", "долг", "взыскание"],
+    "file_url": "https://example.com/docs/statement_court.docx",
+    "user_types": ["personal", "business"],
+    "cases": ["debt"]
+  },
+  {
+    "id": "contract_sale_auto",
+    "category": "Договоры",
+    "subcategory": "Купля-продажа",
+    "title": "Договор купли-продажи автомобиля",
+    "description": "Для оформления покупки/продажи транспортного средства.",
+    "tags": ["купля-продажа", "автомобиль", "тс", "авто"],
+    "file_url": "https://example.com/docs/contract_sale_auto.docx",
+    "user_types": ["personal"],
+    "cases": ["general"]
+  },
+  {
+    "id": "complaint_service",
+    "category": "Претензии и жалобы",
+    "subcategory": "Некачественные услуги",
+    "title": "Претензия о некачественном оказании услуг",
+    "description": "При неудовлетворительном качестве оказанных услуг.",
+    "tags": ["претензия", "услуги", "качество", "недостатки"],
+    "file_url": "https://example.com/docs/complaint_service.docx",
+    "user_types": ["personal", "business"],
+    "cases": ["complaint", "services"]
+  }
+]
